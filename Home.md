@@ -7,6 +7,7 @@ This pages lists the limitations of the API and implementations
 ### Non hardcoded limitations
 
 * Currently, all filesystems are **read only**.
+* FileStores do not support any form of attributes.
 
 ### Hardcoded limitations
 
