@@ -4,10 +4,16 @@ This pages lists the limitations of the API and implementations
 
 ## GENERAL LIMITATIONS
 
+### Non hardcoded limitations
+
 * Currently, all filesystems are **read only**.
-* No support for setting file attributes (**HARDCODED**).
-* No support for any form of `Channel` (**HARDCODED**).
-* Filesystems can only have one root, one FileStore (**HARDCODED**).
+
+### Hardcoded limitations
+
+* No support for setting file attributes.
+* No support for any form of `Channel`s.
+* Filesystems can only have one root, one FileStore.
+
 
 ## FTP
 
